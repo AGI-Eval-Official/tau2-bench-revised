@@ -54,10 +54,10 @@ For detailed instructions on running evaluations with τ²-bench, please refer t
 If you use the resources from this project, please cite as follows:
 
 ```bibtex
-@misc{tau2bench-revised2026,
-  author       = {Your Organization/Team Name},
-  title        = {TAU-bench Revised},
+@misc{tau2-bench-revised2026,
+  author       = {AGI-Eval},
+  title        = {tau2-bench-revised},
   year         = {2026},
-  url          = {https://github.com/your-org/tau2-bench-revised}
+  url          = {https://github.com/AGI-Eval-Official/tau2-bench-revised}
 }
 ```
